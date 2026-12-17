@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#00897b"/><stop offset="1" stop-color="#0d1b3d"/></linearGradient></defs>
+  <rect width="640" height="360" fill="url(#g)"/>
+  <text x="320" y="92" font-family="sans-serif" font-size="58" font-weight="bold" fill="#fff" text-anchor="middle">Memory Race</text>
+  <g font-family="sans-serif" font-size="30" font-weight="bold" text-anchor="middle">
+    <rect x="70" y="140" width="150" height="56" rx="12" fill="#81c784"/><text x="145" y="179" fill="#0d1b3d">1 lamp</text>
+    <rect x="245" y="140" width="150" height="56" rx="12" fill="#fff"/><text x="320" y="179" fill="#0d1b3d">2 key</text>
+    <rect x="420" y="140" width="150" height="56" rx="12" fill="#81c784"/><text x="495" y="179" fill="#0d1b3d">3 boot</text>
+    <rect x="70" y="220" width="150" height="56" rx="12" fill="#fff"/><text x="145" y="259" fill="#0d1b3d">4 ???</text>
+    <rect x="245" y="220" width="150" height="56" rx="12" fill="#ffd54f"/><text x="320" y="259" fill="#0d1b3d">5 drum</text>
+    <rect x="420" y="220" width="150" height="56" rx="12" fill="#fff"/><text x="495" y="259" fill="#0d1b3d">6 ???</text>
+  </g>
+  <text x="320" y="326" font-family="sans-serif" font-size="26" fill="#ffd54f" text-anchor="middle">⏱ Remember. Reorder. Win.</text>
+</svg>

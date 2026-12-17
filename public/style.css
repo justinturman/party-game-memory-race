@@ -1,0 +1,67 @@
+body { margin: 0; padding: 0.6rem; font-family: sans-serif; text-align: center; color: #fff;
+       background: radial-gradient(circle at 50% 0%, #00897b, #0d1b3d 70%); min-height: 100vh; }
+[hidden] { display: none !important; }
+h1, h2, h3 { margin: 0.4rem 0; }
+button { font-size: 1.1rem; padding: 0.6rem 1.2rem; border: none; border-radius: 8px;
+         background: #8ab4ff; color: #111; font-weight: bold; cursor: pointer; }
+button:disabled { opacity: 0.4; cursor: default; }
+button.good { background: #81c784; }
+button.secondary { background: #c9c9dc; }
+button.big { font-size: 1.4rem; padding: 0.8rem 1.8rem; }
+.hint { opacity: 0.7; font-size: 0.9rem; }
+.low { color: #ef5350 !important; }
+.clock { font-size: 1.5rem; color: #ffd54f; min-width: 4rem; text-align: right; }
+
+/* ---- Word lists ---- */
+ol.words { list-style: none; margin: 0.6rem auto; padding: 0; max-width: 460px; text-align: left; }
+.w { display: flex; align-items: center; gap: 10px; margin: 5px 0; padding: 0.55rem 0.7rem; background: #fff;
+     color: #0d1b3d; border: 3px solid transparent; border-radius: 10px; font-size: 1.15rem;
+     font-weight: bold; cursor: pointer; user-select: none; -webkit-tap-highlight-color: transparent; }
+.w .num { flex: none; min-width: 1.8rem; text-align: center; background: #0d1b3d; color: #fff;
+          border-radius: 6px; font-size: 0.85rem; padding: 0.1rem 0.3rem; }
+.w .word { flex: 1; }
+.w .mv button { padding: 0.2rem 0.6rem; font-size: 1rem; margin-left: 4px; }
+.w.sel { border-color: #ffd54f; background: #fff8e1; transform: scale(1.03); }
+.w.ok { background: #c8f7c5; border-color: #2e7d32; }
+.w.ok .tick { color: #2e7d32; font-size: 1.3rem; }
+ol.words.static .w { cursor: default; }
+
+/* ---- Phone ---- */
+.topline { display: flex; justify-content: space-between; align-items: center;
+           max-width: 520px; margin: 0 auto 0.4rem; font-weight: bold; }
+.cluebox { max-width: 460px; margin: 0.4rem auto; padding: 0.4rem 0.8rem; background: rgba(255, 213, 79, 0.15);
+           border: 1px solid #ffd54f; border-radius: 10px; font-size: 0.95rem; }
+.cluebox div { margin: 0.15rem 0; }
+.mystats { max-width: 420px; margin: 0.8rem auto; padding: 0.5rem 0.8rem; background: rgba(255, 255, 255, 0.1);
+           border-radius: 10px; text-align: left; }
+.mystats .line { margin: 0.15rem 0; display: flex; justify-content: space-between; }
+.mystats .me { color: #ffd54f; font-weight: bold; }
+#controls { margin: 0.8rem 0; }
+#controls button { margin: 0 4px; }
+.overlay { position: fixed; inset: 0; z-index: 10; background: rgba(10, 10, 32, 0.95); display: flex;
+           flex-direction: column; align-items: center; justify-content: center; padding: 1.2rem; }
+
+/* ---- TV ---- */
+.tvwrap { max-width: 1300px; margin: 0 auto; }
+.tvhead { display: flex; justify-content: space-between; align-items: center; padding: 0 0.5rem; }
+.bigclock { font-size: clamp(2.2rem, 7vw, 4.5rem); font-weight: bold; color: #ffd54f; min-width: 5rem; }
+.tvmsg { font-size: clamp(1.1rem, 2.6vw, 1.7rem); min-height: 1.6em; margin: 0.4rem 0 1rem; }
+.tvcols { display: flex; flex-wrap: wrap; gap: 24px; justify-content: center; align-items: flex-start; }
+.tvleft { flex: 1 1 480px; min-width: 300px; }
+.tvright { flex: 0 1 420px; min-width: 280px; text-align: left; }
+.tvright h2 { text-align: left; }
+ol.tvlist { list-style: none; margin: 0; padding: 0; columns: 2; column-gap: 12px; text-align: left; }
+ol.tvlist li { break-inside: avoid; margin: 0 0 6px; padding: 0.4rem 0.8rem; background: #fff; color: #0d1b3d;
+               border-radius: 10px; font-size: clamp(1.1rem, 2.2vw, 1.6rem); font-weight: bold; }
+ol.tvlist li b { display: inline-block; min-width: 2rem; opacity: 0.55; }
+.banner { font-size: clamp(1.6rem, 4vw, 2.6rem); margin: 0.4rem 0 0.8rem; color: #ffd54f; }
+.racer { display: flex; align-items: center; gap: 10px; margin: 8px 0; text-align: left; }
+.racer .nm { flex: 0 0 9rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 1.1rem; }
+.bar { flex: 1; height: 22px; background: rgba(255, 255, 255, 0.15); border-radius: 11px; overflow: hidden; }
+.bar > i { display: block; height: 100%; background: #81c784; transition: width 0.4s; }
+.racer .ct { flex: 0 0 3.5rem; text-align: right; opacity: 0.8; }
+table.board { width: 100%; border-collapse: collapse; font-size: clamp(0.95rem, 1.8vw, 1.2rem); }
+table.board th { text-align: left; opacity: 0.7; font-weight: normal; padding: 0.2rem 0.5rem; }
+table.board td { padding: 0.35rem 0.5rem; border-top: 1px solid rgba(255, 255, 255, 0.12); }
+table.board tr.away { opacity: 0.55; }
+.foot { max-width: 900px; margin: 1.2rem auto 0; opacity: 0.7; font-size: 0.9rem; }

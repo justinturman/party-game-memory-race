@@ -1,0 +1,11 @@
+{
+  "id": "memory-race",
+  "name": "Memory Race",
+  "category": "Mind Games",
+  "description": "Memorize the list, then race to put the words back in order.",
+  "summary": "Ten words appear for 10 seconds, then vanish. Everyone races on their own phone to put the words back in the original order. Correctly placed words light up green as you go. The first player to get the whole list right wins the round and scores one point per word. Every round the list gets one word longer, and every 30 seconds a clue reveals one word's position. Players can join, pause or leave at any time.",
+  "thumbnail": "thumbnail.jpg",
+  "color": "#00695c",
+  "openJoin": true,
+  "help": "Memorize the list in 10 seconds. Then tap a word to pick it up, and tap another spot to move it there. Words in the right place turn green. First to finish wins the round."
+}
